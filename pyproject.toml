@@ -1,0 +1,14 @@
+[project]
+name = "dependency-injection-and-ioc"
+version = "0.1.0"
+description = "shows how to improve a simple script using Dependency Injection and the IoC principle."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.12.5",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.10",
+]
